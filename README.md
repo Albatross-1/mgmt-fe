@@ -1,5 +1,7 @@
 # Albatross 관리 화면
 
+> 신규 설치와 개발은 [통합 저장소 `albatross-mgmt`](https://github.com/Albatross-1/albatross-mgmt)에서 진행합니다. 이 저장소에서는 통합 이전 소스와 릴리스를 확인할 수 있습니다.
+
 Albatross의 AWS·VMware 서버와 서비스 상태, 서버 지표, 장애 기록, CCE 점검 결과를 확인하는 화면입니다. 처음이라면 데모에서 예시 데이터로 화면을 둘러보세요.
 
 ## 준비물
